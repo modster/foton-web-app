@@ -1,0 +1,7 @@
+{
+  "name": "foton",
+  "description": "## Stitch Instructions\n\nGet the images and code for the following Stitch project's screens:\n\n## Project\nTitle: Camera Interface\nID: 12123816034242042103\n\n## Screens:\n1. Camera Interface - Pronounced Reticule\n    ID: a95e4a028b204859b77529eafaf434b6\n\nUse a utility like `curl -L` to download the hosted URLs.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
